@@ -1,0 +1,4 @@
+# PROVISÓRIO: valores a validar com a coordenação (doc seção 8 e 21).
+carga_horaria_minima_pct: 75     # % da carga horária da disciplina do PPC
+nota_minima: 6.0
+confianca_minima: 0.6
