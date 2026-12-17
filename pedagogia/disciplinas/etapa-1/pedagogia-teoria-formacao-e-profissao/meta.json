@@ -1,0 +1,50 @@
+{
+  "nome": "PEDAGOGIA: TEORIA, FORMAÇÃO E PROFISSÃO",
+  "nucleo": "ACCE",
+  "etapa": 1,
+  "ch_ensino_h_aula_semanal": 2,
+  "ch_extensao_pct": "0",
+  "eixo": "ESPECÍFICA",
+  "projetual": "NÃO",
+  "codigo": "EXAD60636",
+  "hc": [
+    "HC02",
+    "HC03",
+    "HC04",
+    "HC05",
+    "HC07",
+    "HC08",
+    "HC09",
+    "HC10",
+    "HC11",
+    "HC12",
+    "HC13",
+    "HC14",
+    "HC15",
+    "HC16",
+    "HC17",
+    "HC18",
+    "HC19",
+    "HC20",
+    "HC21",
+    "HC24",
+    "HC31",
+    "HC35",
+    "HC36",
+    "HC37",
+    "HC38",
+    "HC39"
+  ],
+  "ods": [
+    "ODS4"
+  ],
+  "ch_semestral_h_aula": 38,
+  "ch_semestral_h_relogio": 31.67,
+  "ch_fonte": "CH semanal x 19 semanas (confere com a matriz curricular)",
+  "arquivos": [
+    "Ementário (Apêndice A do PPC)",
+    "Matriz curricular",
+    "Plano de ensino 2026/1: CEFT - PEDAG - 1 - PEDAGOGIA TEORIA, FORMAÇÃO E PROFISSÃO.pdf"
+  ],
+  "slug": "pedagogia-teoria-formacao-e-profissao"
+}
