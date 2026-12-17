@@ -1,0 +1,515 @@
+{
+  "curso": "Pedagogia",
+  "ppc_versao": "2026-1",
+  "fonte": "ppc\\_PEDAGOGIA",
+  "documentos": [
+    {
+      "tipo": "disciplina",
+      "caminho": "disciplinas/etapa-1/etica-e-cidadania/disciplina.md",
+      "nome": "ÉTICA E CIDADANIA",
+      "codigo": "ENUN51118",
+      "etapa": 1,
+      "ch_h_relogio": 31.67,
+      "ch_h_aula": 38
+    },
+    {
+      "tipo": "disciplina",
+      "caminho": "disciplinas/etapa-1/seminarios-de-pesquisa-em-cidadania-e-direitos-humanos/disciplina.md",
+      "nome": "SEMINÁRIOS DE PESQUISA EM CIDADANIA E DIREITOS HUMANOS",
+      "codigo": "ENAD60201",
+      "etapa": 1,
+      "ch_h_relogio": 63.33,
+      "ch_h_aula": 76
+    },
+    {
+      "tipo": "disciplina",
+      "caminho": "disciplinas/etapa-1/sociologia-da-educacao/disciplina.md",
+      "nome": "SOCIOLOGIA DA EDUCAÇÃO",
+      "codigo": "ENAD60205",
+      "etapa": 1,
+      "ch_h_relogio": 63.33,
+      "ch_h_aula": 76
+    },
+    {
+      "tipo": "disciplina",
+      "caminho": "disciplinas/etapa-1/docencia-na-contemporaneidade/disciplina.md",
+      "nome": "DOCÊNCIA NA CONTEMPORANEIDADE",
+      "codigo": "ENEC50259",
+      "etapa": 1,
+      "ch_h_relogio": 63.33,
+      "ch_h_aula": 76
+    },
+    {
+      "tipo": "disciplina",
+      "caminho": "disciplinas/etapa-1/educacao-infantil-e-desenvolvimento/disciplina.md",
+      "nome": "EDUCAÇÃO INFANTIL E DESENVOLVIMENTO",
+      "codigo": "EXAD60635",
+      "etapa": 1,
+      "ch_h_relogio": 63.33,
+      "ch_h_aula": 76
+    },
+    {
+      "tipo": "disciplina",
+      "caminho": "disciplinas/etapa-1/pedagogia-teoria-formacao-e-profissao/disciplina.md",
+      "nome": "PEDAGOGIA: TEORIA, FORMAÇÃO E PROFISSÃO",
+      "codigo": "EXAD60636",
+      "etapa": 1,
+      "ch_h_relogio": 31.67,
+      "ch_h_aula": 38
+    },
+    {
+      "tipo": "disciplina",
+      "caminho": "disciplinas/etapa-2/introducao-a-cosmovisao-reformada/disciplina.md",
+      "nome": "INTRODUÇÃO À COSMOVISÃO REFORMADA",
+      "codigo": "ENUN51119",
+      "etapa": 2,
+      "ch_h_relogio": 31.67,
+      "ch_h_aula": 38
+    },
+    {
+      "tipo": "disciplina",
+      "caminho": "disciplinas/etapa-2/didatica/disciplina.md",
+      "nome": "DIDÁTICA",
+      "codigo": "ENEC50226",
+      "etapa": 2,
+      "ch_h_relogio": 63.33,
+      "ch_h_aula": 76
+    },
+    {
+      "tipo": "disciplina",
+      "caminho": "disciplinas/etapa-2/psicologia-da-educacao/disciplina.md",
+      "nome": "PSICOLOGIA DA EDUCAÇÃO",
+      "codigo": "ENAD60206",
+      "etapa": 2,
+      "ch_h_relogio": 63.33,
+      "ch_h_aula": 76
+    },
+    {
+      "tipo": "disciplina",
+      "caminho": "disciplinas/etapa-2/seminarios-de-pesquisa-em-sociedade-escola-e-docencia/disciplina.md",
+      "nome": "SEMINÁRIOS DE PESQUISA EM SOCIEDADE, ESCOLA E DOCÊNCIA",
+      "codigo": "EXAD60639",
+      "etapa": 2,
+      "ch_h_relogio": 63.33,
+      "ch_h_aula": 76
+    },
+    {
+      "tipo": "disciplina",
+      "caminho": "disciplinas/etapa-2/alfabetizacao-e-letramento/disciplina.md",
+      "nome": "ALFABETIZAÇÃO E LETRAMENTO",
+      "codigo": "EXAD60640",
+      "etapa": 2,
+      "ch_h_relogio": 63.33,
+      "ch_h_aula": 76
+    },
+    {
+      "tipo": "disciplina",
+      "caminho": "disciplinas/etapa-2/oficina-pedagogica-as-multiplas-infancias/disciplina.md",
+      "nome": "OFICINA PEDAGÓGICA: AS MÚLTIPLAS INFÂNCIAS",
+      "codigo": "EXAD60641",
+      "etapa": 2,
+      "ch_h_relogio": 31.67,
+      "ch_h_aula": 38
+    },
+    {
+      "tipo": "disciplina",
+      "caminho": "disciplinas/etapa-3/ciencia-tecnologia-e-sociedade-nas-humanidades/disciplina.md",
+      "nome": "CIÊNCIA, TECNOLOGIA E SOCIEDADE NAS HUMANIDADES",
+      "codigo": "ENAD60670",
+      "etapa": 3,
+      "ch_h_relogio": 31.67,
+      "ch_h_aula": 38
+    },
+    {
+      "tipo": "disciplina",
+      "caminho": "disciplinas/etapa-3/seminario-de-pesquisa-em-educacao-de-relacoes-etnico-raciais-migrantes-povos-ori/disciplina.md",
+      "nome": "SEMINÁRIO DE PESQUISA EM EDUCAÇÃO DE RELAÇÕES ÉTNICO-RACIAIS, MIGRANTES, POVOS ORIGINÁRIOS E AFRICANIDADES",
+      "codigo": "ENEX51437",
+      "etapa": 3,
+      "ch_h_relogio": 63.33,
+      "ch_h_aula": 76
+    },
+    {
+      "tipo": "disciplina",
+      "caminho": "disciplinas/etapa-3/oficina-pedagogica-alfabetizacao-e-letramento-olhares-interdisciplinares/disciplina.md",
+      "nome": "OFICINA PEDAGÓGICA – ALFABETIZAÇÃO E LETRAMENTO: OLHARES INTERDISCIPLINARES",
+      "codigo": "EXAD60758",
+      "etapa": 3,
+      "ch_h_relogio": 63.33,
+      "ch_h_aula": 76
+    },
+    {
+      "tipo": "disciplina",
+      "caminho": "disciplinas/etapa-3/oficina-pedagogica-linguagens-e-literatura-midias-e-tecnologias/disciplina.md",
+      "nome": "OFICINA PEDAGÓGICA – LINGUAGENS E LITERATURA: MÍDIAS E TECNOLOGIAS",
+      "codigo": "ENEX51439",
+      "etapa": 3,
+      "ch_h_relogio": 31.67,
+      "ch_h_aula": 38
+    },
+    {
+      "tipo": "disciplina",
+      "caminho": "disciplinas/etapa-3/historia-da-educacao/disciplina.md",
+      "nome": "HISTÓRIA DA EDUCAÇÃO",
+      "codigo": "ENEX50501",
+      "etapa": 3,
+      "ch_h_relogio": 63.33,
+      "ch_h_aula": 76
+    },
+    {
+      "tipo": "disciplina",
+      "caminho": "disciplinas/etapa-3/filosofia-da-educacao/disciplina.md",
+      "nome": "FILOSOFIA DA EDUCAÇÃO",
+      "codigo": "ENEC50385",
+      "etapa": 3,
+      "ch_h_relogio": 63.33,
+      "ch_h_aula": 76
+    },
+    {
+      "tipo": "disciplina",
+      "caminho": "disciplinas/etapa-4/escola-e-curriculo/disciplina.md",
+      "nome": "ESCOLA E CURRÍCULO",
+      "codigo": "ENEC50312",
+      "etapa": 4,
+      "ch_h_relogio": 63.33,
+      "ch_h_aula": 76
+    },
+    {
+      "tipo": "disciplina",
+      "caminho": "disciplinas/etapa-4/didatica-questoes-contemporaneas/disciplina.md",
+      "nome": "DIDÁTICA: QUESTÕES CONTEMPORÂNEAS",
+      "codigo": "ENEC50226",
+      "etapa": 4,
+      "ch_h_relogio": 63.33,
+      "ch_h_aula": 76
+    },
+    {
+      "tipo": "disciplina",
+      "caminho": "disciplinas/etapa-4/historia-e-geografia/disciplina.md",
+      "nome": "HISTÓRIA E GEOGRAFIA",
+      "codigo": "ORES51272",
+      "etapa": 4,
+      "ch_h_relogio": 63.33,
+      "ch_h_aula": 76
+    },
+    {
+      "tipo": "disciplina",
+      "caminho": "disciplinas/etapa-4/arte/disciplina.md",
+      "nome": "ARTE",
+      "codigo": "ORES51266",
+      "etapa": 4,
+      "ch_h_relogio": 63.33,
+      "ch_h_aula": 76
+    },
+    {
+      "tipo": "disciplina",
+      "caminho": "disciplinas/etapa-4/seminarios-de-pesquisa-curriculo-didatica-e-trabalho-pedagogico/disciplina.md",
+      "nome": "SEMINÁRIOS DE PESQUISA: CURRÍCULO, DIDÁTICA E TRABALHO PEDAGÓGICO",
+      "codigo": "ENEC50226",
+      "etapa": 4,
+      "ch_h_relogio": 63.33,
+      "ch_h_aula": 76
+    },
+    {
+      "tipo": "disciplina",
+      "caminho": "disciplinas/etapa-5/avaliacao-da-aprendizagem/disciplina.md",
+      "nome": "AVALIAÇÃO DA APRENDIZAGEM",
+      "codigo": "ENEC50075",
+      "etapa": 5,
+      "ch_h_relogio": 63.33,
+      "ch_h_aula": 76
+    },
+    {
+      "tipo": "disciplina",
+      "caminho": "disciplinas/etapa-5/principios-de-empreendedorismo/disciplina.md",
+      "nome": "PRINCÍPIOS DE EMPREENDEDORISMO",
+      "codigo": "ENUN52242",
+      "etapa": 5,
+      "ch_h_relogio": 31.67,
+      "ch_h_aula": 38
+    },
+    {
+      "tipo": "disciplina",
+      "caminho": "disciplinas/etapa-5/lingua-portuguesa/disciplina.md",
+      "nome": "LÍNGUA PORTUGUESA",
+      "codigo": "ENEX50305",
+      "etapa": 5,
+      "ch_h_relogio": 63.33,
+      "ch_h_aula": 76
+    },
+    {
+      "tipo": "disciplina",
+      "caminho": "disciplinas/etapa-5/matematica/disciplina.md",
+      "nome": "MATEMÁTICA",
+      "codigo": "ENEX50306",
+      "etapa": 5,
+      "ch_h_relogio": 63.33,
+      "ch_h_aula": 76
+    },
+    {
+      "tipo": "disciplina",
+      "caminho": "disciplinas/etapa-5/seminarios-de-pesquisa-relacoes-pedagogicas-e-dificuldades-de-aprendizagem/disciplina.md",
+      "nome": "SEMINÁRIOS DE PESQUISA: RELAÇÕES PEDAGÓGICAS E DIFICULDADES DE APRENDIZAGEM",
+      "codigo": null,
+      "etapa": 5,
+      "ch_h_relogio": 31.67,
+      "ch_h_aula": 38
+    },
+    {
+      "tipo": "disciplina",
+      "caminho": "disciplinas/etapa-5/oficina-pedagogica-multiplos-olhares-e-conhecimento-de-mundo/disciplina.md",
+      "nome": "OFICINA PEDAGÓGICA: MÚLTIPLOS OLHARES E CONHECIMENTO DE MUNDO",
+      "codigo": "EXAD60730",
+      "etapa": 5,
+      "ch_h_relogio": 63.33,
+      "ch_h_aula": 76
+    },
+    {
+      "tipo": "disciplina",
+      "caminho": "disciplinas/etapa-6/tecnologias-digitais-e-processos-de-ensino-e-aprendizagem/disciplina.md",
+      "nome": "TECNOLOGIAS DIGITAIS E PROCESSOS DE ENSINO E APRENDIZAGEM",
+      "codigo": "ENEC51051",
+      "etapa": 6,
+      "ch_h_relogio": 63.33,
+      "ch_h_aula": 76
+    },
+    {
+      "tipo": "disciplina",
+      "caminho": "disciplinas/etapa-6/neurociencia-e-aprendizagem/disciplina.md",
+      "nome": "NEUROCIÊNCIA E APRENDIZAGEM",
+      "codigo": "ENEX50729",
+      "etapa": 6,
+      "ch_h_relogio": 63.33,
+      "ch_h_aula": 76
+    },
+    {
+      "tipo": "disciplina",
+      "caminho": "disciplinas/etapa-6/projetos-empreendedores/disciplina.md",
+      "nome": "PROJETOS EMPREENDEDORES",
+      "codigo": "ENUN51121",
+      "etapa": 6,
+      "ch_h_relogio": 31.67,
+      "ch_h_aula": 38
+    },
+    {
+      "tipo": "disciplina",
+      "caminho": "disciplinas/etapa-6/oficina-pedagogica-de-pesquisa-em-educacao/disciplina.md",
+      "nome": "OFICINA PEDAGÓGICA DE PESQUISA EM EDUCAÇÃO",
+      "codigo": "ENEC50801",
+      "etapa": 6,
+      "ch_h_relogio": 31.67,
+      "ch_h_aula": 38
+    },
+    {
+      "tipo": "disciplina",
+      "caminho": "disciplinas/etapa-6/ciencias-da-natureza/disciplina.md",
+      "nome": "CIÊNCIAS DA NATUREZA",
+      "codigo": "ENEX50302",
+      "etapa": 6,
+      "ch_h_relogio": 63.33,
+      "ch_h_aula": 76
+    },
+    {
+      "tipo": "disciplina",
+      "caminho": "disciplinas/etapa-6/oficina-pedagogica-matematica-e-suas-interfaces/disciplina.md",
+      "nome": "OFICINA PEDAGÓGICA: MATEMÁTICA E SUAS INTERFACES",
+      "codigo": "EXAD60738",
+      "etapa": 6,
+      "ch_h_relogio": 63.33,
+      "ch_h_aula": 76
+    },
+    {
+      "tipo": "disciplina",
+      "caminho": "disciplinas/etapa-7/oficina-pedagogica-de-gestao-escolar-e-politicas-publicas-da-educacao/disciplina.md",
+      "nome": "OFICINA PEDAGÓGICA DE GESTÃO ESCOLAR E POLÍTICAS PÚBLICAS DA EDUCAÇÃO",
+      "codigo": "ENEC50826",
+      "etapa": 7,
+      "ch_h_relogio": 63.33,
+      "ch_h_aula": 76
+    },
+    {
+      "tipo": "disciplina",
+      "caminho": "disciplinas/etapa-7/pedagogia-social/disciplina.md",
+      "nome": "PEDAGOGIA SOCIAL",
+      "codigo": "ENEX50792",
+      "etapa": 7,
+      "ch_h_relogio": 31.67,
+      "ch_h_aula": 38
+    },
+    {
+      "tipo": "disciplina",
+      "caminho": "disciplinas/etapa-7/seminario-de-pesquisa-corpo-movimento-e-ludicidade-na-aprendizagem/disciplina.md",
+      "nome": "SEMINÁRIO DE PESQUISA: CORPO, MOVIMENTO E LUDICIDADE NA APRENDIZAGEM",
+      "codigo": null,
+      "etapa": 7,
+      "ch_h_relogio": 63.33,
+      "ch_h_aula": 76
+    },
+    {
+      "tipo": "disciplina",
+      "caminho": "disciplinas/etapa-7/oficina-pedagogica-praticas-pedagogicas-inclusivas/disciplina.md",
+      "nome": "OFICINA PEDAGÓGICA: PRÁTICAS PEDAGÓGICAS INCLUSIVAS",
+      "codigo": "EXAD60745",
+      "etapa": 7,
+      "ch_h_relogio": 63.33,
+      "ch_h_aula": 76
+    },
+    {
+      "tipo": "disciplina",
+      "caminho": "disciplinas/etapa-7/sustentabilidade-e-educacao-ambiental/disciplina.md",
+      "nome": "SUSTENTABILIDADE E EDUCAÇÃO AMBIENTAL",
+      "codigo": null,
+      "etapa": 7,
+      "ch_h_relogio": 63.33,
+      "ch_h_aula": 76
+    },
+    {
+      "tipo": "disciplina",
+      "caminho": "disciplinas/etapa-8/oficina-pedagogica-de-educacao-especial-e-libras/disciplina.md",
+      "nome": "OFICINA PEDAGÓGICA DE EDUCAÇÃO ESPECIAL E LIBRAS",
+      "codigo": null,
+      "etapa": 8,
+      "ch_h_relogio": 63.33,
+      "ch_h_aula": 76
+    },
+    {
+      "tipo": "disciplina",
+      "caminho": "disciplinas/etapa-8/aprendizagem-do-adulto-eja-e-formacao-profissional/disciplina.md",
+      "nome": "APRENDIZAGEM DO ADULTO: EJA E FORMAÇÃO PROFISSIONAL",
+      "codigo": null,
+      "etapa": 8,
+      "ch_h_relogio": 63.33,
+      "ch_h_aula": 76
+    },
+    {
+      "tipo": "disciplina",
+      "caminho": "disciplinas/etapa-8/arte-educacao-e-patrimonio-cultural/disciplina.md",
+      "nome": "ARTE, EDUCAÇÃO E PATRIMÔNIO CULTURAL",
+      "codigo": null,
+      "etapa": 8,
+      "ch_h_relogio": 31.67,
+      "ch_h_aula": 38
+    },
+    {
+      "tipo": "disciplina",
+      "caminho": "disciplinas/etapa-8/gestao-pedagogica-das-relacoes-escola-e-familia/disciplina.md",
+      "nome": "GESTÃO PEDAGÓGICA DAS RELAÇÕES ESCOLA E FAMÍLIA",
+      "codigo": null,
+      "etapa": 8,
+      "ch_h_relogio": 31.67,
+      "ch_h_aula": 38
+    },
+    {
+      "tipo": "disciplina",
+      "caminho": "disciplinas/etapa-8/oficina-pedagogica-em-espacos-formais-e-nao-escolares/disciplina.md",
+      "nome": "OFICINA PEDAGÓGICA EM ESPAÇOS FORMAIS E NÃO ESCOLARES",
+      "codigo": null,
+      "etapa": 8,
+      "ch_h_relogio": 63.33,
+      "ch_h_aula": 76
+    },
+    {
+      "tipo": "geral",
+      "caminho": "ppc-pedagogia.md",
+      "componentes_sem_ementa": [
+        {
+          "nome": "ESTÁGIO SUPERVISIONADO I",
+          "etapa": 1,
+          "ch_h_relogio": 40.0
+        },
+        {
+          "nome": "PROJETO INTEGRADOR DE EXTENSÃO I",
+          "etapa": 1,
+          "ch_h_relogio": 30.0
+        },
+        {
+          "nome": "ESTÁGIO SUPERVISIONADO II",
+          "etapa": 2,
+          "ch_h_relogio": 60.0
+        },
+        {
+          "nome": "PROJETO INTEGRADOR DE EXTENSÃO II",
+          "etapa": 2,
+          "ch_h_relogio": 50.0
+        },
+        {
+          "nome": "ESTÁGIO SUPERVISIONADO III",
+          "etapa": 3,
+          "ch_h_relogio": 60.0
+        },
+        {
+          "nome": "PROJETO INTEGRADOR DE EXTENSÃO III",
+          "etapa": 3,
+          "ch_h_relogio": 50.0
+        },
+        {
+          "nome": "ESTÁGIO SUPERVISIONADO IV",
+          "etapa": 4,
+          "ch_h_relogio": 60.0
+        },
+        {
+          "nome": "PROJETO INTEGRADOR DE EXTENSÃO IV",
+          "etapa": 4,
+          "ch_h_relogio": 50.0
+        },
+        {
+          "nome": "ESTÁGIO SUPERVISIONADO V",
+          "etapa": 5,
+          "ch_h_relogio": 70.0
+        },
+        {
+          "nome": "PROJETO INTEGRADOR DE EXTENSÃO V",
+          "etapa": 5,
+          "ch_h_relogio": 40.0
+        },
+        {
+          "nome": "ESTÁGIO SUPERVISIONADO VI",
+          "etapa": 6,
+          "ch_h_relogio": 60.0
+        },
+        {
+          "nome": "PROJETO INTEGRADOR DE EXTENSÃO VI",
+          "etapa": 6,
+          "ch_h_relogio": 40.0
+        },
+        {
+          "nome": "ESTÁGIO SUPERVISIONADO VII",
+          "etapa": 7,
+          "ch_h_relogio": 50.0
+        },
+        {
+          "nome": "PROJETO INTEGRADOR DE EXTENSÃO VII",
+          "etapa": 7,
+          "ch_h_relogio": 40.0
+        },
+        {
+          "nome": "PROJETO INTEGRADOR DE EXTENSÃO VIII",
+          "etapa": 8,
+          "ch_h_relogio": 40.0
+        }
+      ]
+    },
+    {
+      "tipo": "regra_aproveitamento",
+      "caminho": "curso/regras-aproveitamento.md"
+    },
+    {
+      "tipo": "matriz",
+      "caminho": "curso/matriz-curricular.md"
+    },
+    {
+      "tipo": "matriz",
+      "caminho": "curso/equivalencias.md"
+    },
+    {
+      "tipo": "geral",
+      "caminho": "curso/resolucao-cepe-017-2025.md"
+    }
+  ],
+  "anomalias": [
+    "bloco duplicado no ementário (ignorado): ÉTICA E CIDADANIA (etapa 1)",
+    "bloco duplicado no ementário (ignorado): INTRODUÇÃO À COSMOVISÃO REFORMADA (etapa 2)",
+    "sem plano de ensino: SEMINÁRIO DE PESQUISA EM EDUCAÇÃO DE RELAÇÕES ÉTNICO-RACIAIS, MIGRANTES, POVOS ORIGINÁRIOS E AFRICANIDADES",
+    "sem plano de ensino: OFICINA PEDAGÓGICA – ALFABETIZAÇÃO E LETRAMENTO: OLHARES INTERDISCIPLINARES"
+  ]
+}

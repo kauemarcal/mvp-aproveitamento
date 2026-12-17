@@ -1,0 +1,21 @@
+{
+  "nome": "SEMINÁRIO DE PESQUISA EM EDUCAÇÃO DE RELAÇÕES ÉTNICO-RACIAIS, MIGRANTES, POVOS ORIGINÁRIOS E AFRICANIDADES",
+  "nucleo": "ACCE",
+  "etapa": 3,
+  "ch_ensino_h_aula_semanal": 4,
+  "ch_extensao_pct": "0",
+  "eixo": "ESPECÍFICA",
+  "projetual": "SIM",
+  "ch_semestral_h_aula": 76,
+  "ch_semestral_h_relogio": 63.33,
+  "ch_fonte": "CH semanal x 19 semanas (confere com a matriz curricular)",
+  "codigo": "ENEX51437",
+  "codigo_fonte": "tabela de equivalências (plano de ensino sem código)",
+  "arquivos": [
+    "Ementário (Apêndice A do PPC)",
+    "Matriz curricular"
+  ],
+  "slug": "seminario-de-pesquisa-em-educacao-de-relacoes-etnico-raciais-migrantes-povos-ori",
+  "hc": null,
+  "ods": null
+}
