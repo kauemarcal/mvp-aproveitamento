@@ -1,0 +1,6 @@
+[server]
+headless = true        # não pede e-mail na primeira execução e não trava esperando entrada
+port = 8501
+
+[browser]
+gatherUsageStats = false
